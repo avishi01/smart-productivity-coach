@@ -40,6 +40,8 @@ An AI-powered productivity tracker that helps users analyze study habits, predic
 ---
 
 ## ▶️ Run Locally
+## Live Demo
+https://smart-appuctivity-coach-yzcj8yc9jtfvn2tcooryb6.streamlit.app/
 
 ```bash
 streamlit run app.py
