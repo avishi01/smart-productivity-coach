@@ -17,8 +17,7 @@ st.caption("Track your habits, analyze patterns, and get AI insights")
 st.markdown("---")
 
 # ---------------- KEY MANAGEMENT ----------------
-st.header("🔑 AI Setup")
-api_key = st.text_input("Paste your Gemini API Key here:", type="password", help="Get a key from Google AI Studio")
+api_key = st.secrets["GEMINI_API_KEY"] 
 
 # Initialize AI client in session state so it persists across screen recordings/reruns
 if "ai_client" not in st.session_state:
